@@ -5,7 +5,7 @@ Documentação técnica oficial do código-fonte e dos ambientes do projeto **Eu
 ## Visão Geral do Software
 **Eucaliptos** é um jogo narrativo em 3D desenvolvido na **Unity** (C#) utilizando o **Universal Render Pipeline (URP)** e o **Unity Input System**. A aplicação acompanha o protagonista **Carlos Dias** ao longo de dias e momentos de progressão narrativa, integrando exploração em terceira pessoa, múltiplos modos de locomoção com adaptação física ao terreno, interações contextuais por proximidade, diálogos ramificados em JSON e alterações visuais dinâmicas na cena.
 
-![Visão geral da área urbana e praça central de Eucaliptos](https://raw.githubusercontent.com/viniciusabdala/TCC-Elixir---Eucaliptos/main/docs/imagens/praca-central.jpg)
+[Visão geral da área urbana e praça central de Eucaliptos](https://raw.githubusercontent.com/viniciusabdala/TCC-Elixir---Eucaliptos/main/docs/imagens/praca-central.jpg)
 *Figura 1 — Vista geral da praça central e do entorno urbano no editor da Unity.*
 
 ## Índice da Documentação
