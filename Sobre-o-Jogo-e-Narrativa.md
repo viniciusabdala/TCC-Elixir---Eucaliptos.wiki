@@ -19,6 +19,7 @@ Ao desembarcar em Eucaliptos e conferir seu cronograma de pautas, Carlos percebe
 * **Dia 3 — O Mural:** Utilizando o patinete elétrico, Carlos visita uma área cultural ao ar livre repleta de murais e esculturas, onde interage com os artistas **Clarice Duarte** e **Enzo Ferreira** e recebe o reconhecimento profissional da fotógrafa **Silvia Toledo**.
 * **Dia 4 — O Festival:** No encerramento da viagem, Carlos enfrenta o trânsito intenso até o recinto do **Eucaliptos Festival**, conhece o fã **João** e o segurança **Michael Neves**, e garante acesso à área de imprensa para fotografar o show da cantora **Charlott3**.
 <img width="959" height="520" alt="Screenshot 2026-11-27 185316" src="https://github.com/user-attachments/assets/d3091e4b-e472-4242-aa29-4f22a7699567" />
+Figura 1 — Cenário do Eucaliptos Festival, palco principal do clímax do Ato 2.
 
 ### Ato 3 — A Escolha
 De volta à sua cidade natal, Carlos envia o material produzido e reencontra Rita Santana na cafeteria. Impressionada com a qualidade das fotografias e informando que Pedro decidiu deixar a redação, Rita oferece a Carlos a vaga oficial de fotógrafo do jornal e o presenteia com um cartão de **30 dias de assinatura da Driver**. Cabe ao jogador decidir o desfecho da jornada de Carlos: aceitar o cargo fixo na redação ou seguir carreira como fotógrafo profissional independente, sempre acompanhado das bicicletas e patinetes elétricos da Driver.
