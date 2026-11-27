@@ -26,18 +26,6 @@
 ## Ambientação e Cenários Modelados
 
 1. **Praça Central:** Ponto de partida da exploração urbana em frente ao hotel de Carlos, marcada pela estátua central, bancos, vegetação e pelo estande de locação da **Driver**.
-
-![Praça central e entorno urbano](https://raw.githubusercontent.com/viniciusabdala/TCC-Elixir---Eucaliptos/main/docs/imagens/praca-central.jpg)
-*Figura 2 — Praça central de Eucaliptos.*
-
 2. **Bosque e Lago:** Área natural nos arredores da cidade com relevo acidentado, trilha de terra e lago central onde ocorre a pauta do Dia 1.
-
-![Trilha e lago do bosque](https://raw.githubusercontent.com/viniciusabdala/TCC-Elixir---Eucaliptos/main/docs/imagens/lago-trilha.jpg)
-*Figura 3 — Área natural do bosque com lago e trilha de terra.*
-
 3. **Avenidas e Setor Urbano/Industrial:** Vias dotadas de ciclovias e áreas abertas que conectam os bairros, o complexo industrial e os espaços de manifestação pública.
-
-![Área urbana e palco externo](https://raw.githubusercontent.com/viniciusabdala/TCC-Elixir---Eucaliptos/main/docs/imagens/area-industrial-palco.jpg)
-*Figura 4 — Setor urbano com palco externo, manifestação e complexo industrial ao fundo.*
-
 4. **Recinto do Eucaliptos Festival:** Espaço fechado com pórtico iluminado, palco principal, iluminação cênica, barracas de alimentação, ambulância e área reservada para imprensa.
