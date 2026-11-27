@@ -31,10 +31,12 @@ Figura 1 — Praça central de Eucaliptos, ponto de partida da exploração urba
 
 2. **Bosque e Lago:** Área natural nos arredores da cidade com relevo acidentado, trilha de terra e lago central onde ocorre a pauta do Dia 1.
 <img width="938" height="520" alt="Screenshot 2026-11-27 185456" src="https://github.com/user-attachments/assets/7233a374-c191-45f6-a471-54d214f9528e" />
+Figura 2 — Área natural do bosque com lago e trilha de terra.
 
 3. **Avenidas e Setor Urbano/Industrial:** Vias dotadas de ciclovias e áreas abertas que conectam os bairros, o complexo industrial e os espaços de manifestação pública.
 <img width="947" height="509" alt="Screenshot 2026-11-27 185356" src="https://github.com/user-attachments/assets/d4f9d6da-3c36-4590-9425-b5c539a1630f" />
+Figura 3 — Setor urbano e industrial com palco externo e aglomeração.
 
 4. **Recinto do Eucaliptos Festival:** Espaço fechado com pórtico iluminado, palco principal, iluminação cênica, barracas de alimentação, ambulância e área reservada para imprensa.
 <img width="959" height="520" alt="Screenshot 2026-11-27 185316" src="https://github.com/user-attachments/assets/ecab269a-d2eb-4dc5-932d-a87413df9b42" />
-
+Figura 4 - Área em que ocorre o show da Idol Charlott3.
