@@ -4,10 +4,6 @@ Documentação oficial de **Game Design**, **Narrativa** e **Engenharia de Softw
 
 ## Visão Geral do Projeto
 **Eucaliptos** é um jogo digital narrativo em 3D desenvolvido na **Unity** (C#) utilizando o **Universal Render Pipeline (URP)** e o **Unity Input System**. O projeto aplica a gamificação vinculada à proposta da **Driver**, uma locadora de bicicletas e patinetes elétricos. Na história, o jogador acompanha **Carlos Dias**, um funcionário de jornal enviado à cidade fictícia de Eucaliptos durante uma semana para realizar a cobertura fotográfica de diferentes pautas culturais e urbanas, utilizando os veículos da locadora para explorar a cidade.
-
-![Visão geral da área urbana e praça central de Eucaliptos](https://raw.githubusercontent.com/viniciusabdala/TCC-Elixir---Eucaliptos/main/docs/imagens/praca-central.jpg)
-*Figura 1 — Vista geral da praça central e do entorno urbano no editor da Unity.*
-
 ## Índice da Documentação
 
 ### Parte I — O Jogo (Game Design e Narrativa)
