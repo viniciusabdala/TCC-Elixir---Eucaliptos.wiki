@@ -27,6 +27,9 @@ Responsável por converter arquivos `.json` (`TextAsset`) em estruturas navegáv
 }
 ```
 <img width="1042" height="553" alt="Screenshot 2026-11-27 194909" src="https://github.com/user-attachments/assets/7e35ff64-773a-4c8d-9d76-a3e706f778bd" />
-Figura — Exibição da fala de Carlos Dias (slot esquerdo) durante interação no bosque.
+Figura 1 — Exibição da fala de Carlos Dias no slot esquerdo (spriteEsquerda) da caixa de diálogo.
+
+---
+
 <img width="1040" height="550" alt="Screenshot 2026-11-27 194844" src="https://github.com/user-attachments/assets/a75f72f7-637e-45aa-a653-807b8d274b4d" />
-Figura — Exibição da fala de Fortunato Gomes (slot direito) e atualização dinâmica do nome do personagem na UI.
+Figura 2 — Exibição da fala de Fortunato Gomes no slot direito (spriteDireita) e atualização dinâmica do nome do falante na UI.
