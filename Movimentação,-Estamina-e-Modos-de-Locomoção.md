@@ -13,6 +13,7 @@ No método `PlayerMoveAndRotate()`:
 1. Calcula o ângulo alvo somando a direção do input (`Mathf.Atan2(x, z) * Mathf.Rad2Deg`) com a rotação horizontal da câmera (`playerCamera.eulerAngles.y`).
 2. Suaviza a rotação do jogador usando `Mathf.SmoothDampAngle` com o tempo de amortecimento definido por `playerRotateDampening`.
 3. Move o personagem na direção frontal resultante multiplicada por `playerWalkSpeed * sprintMultiplier * Time.deltaTime`, somada ao vetor de deslocamento vertical (`verticalMove`).
+<img width="1047" height="554" alt="Screenshot 2026-11-27 185136" src="https://github.com/user-attachments/assets/fc1d3882-4a5d-4f4b-8c69-9bc1f0d4fc4f" />
 
 ### Gravidade e Pulo (`Jump()`)
 * Quando `playerCharacterController.isGrounded` é verdadeiro e `podeMover` está ativo, `verticalVelocity` é mantida em `-1f` para assegurar contato constante com o solo.
