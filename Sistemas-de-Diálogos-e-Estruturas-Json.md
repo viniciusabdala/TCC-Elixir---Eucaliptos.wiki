@@ -25,6 +25,6 @@ Responsável por converter arquivos `.json` (`TextAsset`) em estruturas navegáv
     }
   ]
 }
-
+```
 <img width="1042" height="553" alt="Screenshot 2026-11-27 194909" src="https://github.com/user-attachments/assets/7e35ff64-773a-4c8d-9d76-a3e706f778bd" />
 <img width="1040" height="550" alt="Screenshot 2026-11-27 194844" src="https://github.com/user-attachments/assets/a75f72f7-637e-45aa-a653-807b8d274b4d" />
