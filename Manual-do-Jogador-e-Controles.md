@@ -26,3 +26,4 @@ A integração com o serviço da **Driver** reflete-se diretamente na mecânica 
 * **Modo `0` — A pé:** Velocidade base `4.0`, curva ágil (`0.1`) e pulo habilitado. Ideal para circulação em locais fechados e aproximação precisa de NPCs.
 * **Modo `1` — Bicicleta:** Velocidade base `9.0`, curva intermediária (`0.3`) e alinhamento físico automático ao relevo do terreno via Raycast duplo.
 * **Modo `2` — Patinete Elétrico:** Velocidade base `12.0` e curva suavizada (`0.6`), indicado para deslocamentos rápidos entre bairros distantes.
+<img width="1045" height="551" alt="Screenshot 2026-11-27 185213" src="https://github.com/user-attachments/assets/d678046d-5d32-4a41-b753-41a96514db6c" />
