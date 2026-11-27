@@ -2,6 +2,13 @@
 
 ## `VisualPlayer.cs`
 Gerencia a representação visual do jogador conforme o modo de locomoção ativo e calcula a inclinação longitudinal em terrenos inclinados sem depender de simulação de corpo rígido (`Rigidbody`).
+<img width="1045" height="551" alt="Screenshot 2026-11-27 185213" src="https://github.com/user-attachments/assets/72a9e532-b250-486e-8b41-5977e39e0ace" />
+Figura 1 — Modelo visual alternado para bicicleta, equipado com pontos de referência na roda dianteira e traseira para cálculo de inclinação.
+
+---
+<img width="939" height="517" alt="Screenshot 2026-11-27 200622" src="https://github.com/user-attachments/assets/8e392470-877a-4f87-9a91-24c2eb3b0e8f" />
+Figura 2 — Ambiente natural com desníveis e trilha onde o ajuste angular por Raycast mantém o alinhamento do modelo ao terreno.
+
 
 ### Estrutura `ModeloDeLocomocao`
 Configurada em um array (`modelos`) onde cada índice corresponde ao `modoLocomocao` do `PlayerController`:
