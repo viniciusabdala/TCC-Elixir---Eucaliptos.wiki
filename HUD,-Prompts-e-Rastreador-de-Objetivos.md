@@ -46,4 +46,5 @@ Classe serializável (`[Serializable]`) configurada na lista `objetivos` do comp
 3. Valida se `escolhido != null` e se o texto não é nulo ou composto apenas por espaços em branco (`!string.IsNullOrWhiteSpace(escolhido.texto)`).
 4. Atualiza a visibilidade do painel (`painel.SetActive(temTexto)`) e, quando ativo, concatena o campo `prefixo` (padrão `"Objetivo atual: "`) com `escolhido.texto` no componente `TMP_Text textoObjetivo`.
 <img width="724" height="90" alt="Screenshot 2026-11-27 200901" src="https://github.com/user-attachments/assets/a54114e6-c03a-419a-9d92-e8dc4b7f9b3b" />
+
 Figura 1 — Rastreador de objetivos (ObjetivoUI) exibindo "Objetivo atual: Fale com os locais" no canto inferior direito e barra de estamina (UIController) na base da tela.
