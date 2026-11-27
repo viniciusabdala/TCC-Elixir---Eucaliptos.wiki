@@ -18,9 +18,5 @@ Ao desembarcar em Eucaliptos e conferir seu cronograma de pautas, Carlos percebe
 * **Dia 2 — A Manifestação:** Acordado cedo pelo barulho nas ruas, Carlos documenta um protesto ambiental e de mobilidade urbana contra a poluição dos carros e o aquecimento global, conhecendo a líder do movimento, **Letícia Magalhães**, e o organizador ciclista **Caio Duarte**.
 * **Dia 3 — O Mural:** Utilizando o patinete elétrico, Carlos visita uma área cultural ao ar livre repleta de murais e esculturas, onde interage com os artistas **Clarice Duarte** e **Enzo Ferreira** e recebe o reconhecimento profissional da fotógrafa **Silvia Toledo**.
 * **Dia 4 — O Festival:** No encerramento da viagem, Carlos enfrenta o trânsito intenso até o recinto do **Eucaliptos Festival**, conhece o fã **João** e o segurança **Michael Neves**, e garante acesso à área de imprensa para fotografar o show da cantora **Charlott3**.
-
-![Vista do recinto do Eucaliptos Festival](https://raw.githubusercontent.com/viniciusabdala/TCC-Elixir---Eucaliptos/main/docs/imagens/festival.jpg)
-*Figura 1 — Cenário do Eucaliptos Festival, palco principal do clímax do Ato 2.*
-
 ### Ato 3 — A Escolha
 De volta à sua cidade natal, Carlos envia o material produzido e reencontra Rita Santana na cafeteria. Impressionada com a qualidade das fotografias e informando que Pedro decidiu deixar a redação, Rita oferece a Carlos a vaga oficial de fotógrafo do jornal e o presenteia com um cartão de **30 dias de assinatura da Driver**. Cabe ao jogador decidir o desfecho da jornada de Carlos: aceitar o cargo fixo na redação ou seguir carreira como fotógrafo profissional independente, sempre acompanhado das bicicletas e patinetes elétricos da Driver.
