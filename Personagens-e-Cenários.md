@@ -2,7 +2,7 @@
 
 ## Elenco de Personagens
 
-### Protagonista e Redação
+### Protagonista e Núcleo do Jornal
 * **Carlos Dias (Protagonista):** Jovem alto, magro, de cabelos castanhos levemente bagunçados e corte social. Funcionário dedicado de um jornal, encontra na viagem a Eucaliptos a chance de transformar sua paixão pela fotografia em profissão.
 * **Rita Santana (Editora-Chefe):** Mulher de postura séria e gentil, cabelos cacheados presos em um coque com uma caneta, óculos e blazer cinza-escuro. Reconhece o potencial de Carlos e viabiliza sua cobertura em Eucaliptos.
 
