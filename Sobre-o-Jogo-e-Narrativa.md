@@ -1,7 +1,7 @@
 # Sobre o Jogo e Narrativa
 
 ## Proposta e Gamificação
-**Eucaliptos** é um jogo  de narrativa interativa e exploração urbana desenvolvido na **Unity** (C#) que utiliza a gamificação vinculada à proposta da **Driver**, uma locadora de bicicletas e patinetes elétricos. O projeto conecta a experiência de deslocamento urbano sustentável à descoberta cultural e à fotografia documental na cidade fictícia de **Eucaliptos**.
+**Eucaliptos** é um jogo digital de narrativa interativa e exploração urbana desenvolvido na **Unity** (C#) que utiliza a gamificação vinculada à proposta da **Driver**, uma locadora de bicicletas e patinetes elétricos. O projeto conecta a experiência de deslocamento urbano sustentável à descoberta cultural e à fotografia documental na cidade fictícia de **Eucaliptos**.
 
 ## Sinopse e Estrutura em Três Atos
 
