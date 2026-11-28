@@ -1,6 +1,6 @@
 # Arquitetura e Padrões de Projeto
 
-A base de código localizada em `Assets/Scripts` é composta por **21 arquivos C#** organizados em torno de desacoplamento entre lógica de estado, entrada do usuário, mundo 3D e interface gráfica.
+A base de código localizada em `Assets/Scripts` é  por **21 arquivos C#** organizados em torno de desacoplamento entre lógica de estado, entrada do usuário, mundo 3D e interface gráfica.
 
 ## Padrões de Projeto Identificados
 
