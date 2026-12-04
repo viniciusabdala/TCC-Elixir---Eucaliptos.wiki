@@ -26,17 +26,27 @@ Ao longo de **cinco dias** de estadia, o protagonista explora diferentes ambient
 * **Praça Central:** Espaço público com uma estátua no centro, áreas de circulação de pedestres e um estacionamento próximo relacionado às mudanças urbanas do local.
 <img width="956" height="526" alt="Screenshot 2026-11-30 181217" src="https://github.com/user-attachments/assets/9713b0de-0f5a-41d6-bcce-ae2ab18f6b98" />
 
+---
+
 * **Bosque:** Região arborizada nos arredores da cidade, com um pequeno lago e o acampamento improvisado de Fortunato Gomes.
 <img width="1044" height="541" alt="Screenshot 2026-11-30 171235" src="https://github.com/user-attachments/assets/ed029b7b-8d20-4284-9430-e0d42571f399" />
+
+---
 
 * **Local da Manifestação:** Região urbana ocupada por participantes de um protesto contra o calor global e a poluição automotiva, com cartazes e ciclistas.
 <img width="901" height="549" alt="Screenshot 2026-11-30 181629" src="https://github.com/user-attachments/assets/1458c89c-e720-4762-9a31-c434b57451eb" />
 
+---
+
 * **Mural de Arte:** Espaço artístico a céu aberto que reúne murais, esculturas, restaurantes e pequenos bares.
 <img width="916" height="552" alt="Screenshot 2026-11-30 181349" src="https://github.com/user-attachments/assets/ec0cbd45-b9e8-4de1-9072-5059aa6fef2b" />
 
+---
+
 * **Festival:** Local do evento principal, contendo barracas de comida, produtos artesanais, grande concentração de público, palco e área reservada à imprensa.
 <img width="914" height="549" alt="Screenshot 2026-11-30 181529" src="https://github.com/user-attachments/assets/df0a9638-3840-4c63-894b-5a5ebe8f5bcf" />
+
+---
 
 * **Hotel:** Local onde Carlos fica hospedado e onde as fotografias capturadas ficam visíveis sobre a mesa conforme o progresso.
 * **Jornal e Cafeteria:** Ambientes internos apresentados na introdução e no encerramento da história[cite: 1].
