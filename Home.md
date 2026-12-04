@@ -31,7 +31,7 @@ Figura 1 — Vista geral da praça central e do entorno urbano da cidade fictíc
 11. **[Sistema de Fotografias e Transições](Sistema-de-Fotografias-e-Transicoes)** — Exibição de memórias/fotos com efeito de flash (`FotoUI`) e transições de tela por corrotina (`FadePreto`).
 12. **[Pós-Processamento Dinâmico (URP)](Pos-Processamento-Dinamico-URP)** — Controle automatizado de saturação de cor por dia através do `Saturacao`.
 13. **[Gerenciamento de Cenas, Cutscenes e Pausa](Gerenciamento-de-Cenas-Cutscenes-e-Pausa)** — Navegação entre telas (`MenuManager`), reprodução de vídeos (`CenaQuadrinho`) e congelamento de execução (`MenuPausa`).
-14. **[História e Narrativa](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Historia)
-15. **[Direção Visual e Estética](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Direcao-Visual)
-16. **[Personagens](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Personagens)
+14. **[História e Narrativa](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Historia) - Mostra toda a história de Eucaliptos.
+15. **[Direção Visual e Estética](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Direcao-Visual) - Detalha a estética de Eucaliptos.
+16. **[Personagens](https://github.com/viniciusabdala/TCC-Elixir---Eucaliptos/wiki/Personagens) - Detalha os personagens da trama de Eucaliptos.
 ## Índice da Documentação — Jogo Eucaliptos
